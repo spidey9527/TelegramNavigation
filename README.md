@@ -6,8 +6,8 @@
 
 | 名字 | 链接 | 功能描述 |
 | --- | --- | --- |
-| 快搜机器人 | [@kuai](https://t.me/kuai?start=a_3BAMJA3) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
-| 海搜机器人 | [@haisou](https://t.me/haisou?start=a_7213322412) | 发送关键词，即可发现频道、群组、视频、音乐、图片、文件 |
-| 神马搜索 | [@smss](https://t.me/smss?start=spread_7213322412) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
-| 搜搜(SOSO) | [@soso](https://t.me/soso?start=a_7213322412) | 先改成中文用户名再搜索群组/频道/视频，新手首选 |
-| 超级索引 | [@CJSY](https://t.me/CJSY?start=7213322412) | 发送词语即可搜索关联群组与频道资源 |
+| 快搜机器人 | [@kuai](https://t.me/kuai?start=a_3BAMJA3) | TG必备的搜索引擎，帮你发现有趣的群组，频道、视频、音乐、电影、新闻 |
+| 海搜机器人 | [@haisou](https://t.me/haisou?start=a_7213322412) | 帮你查找 Telegram 中的公开频道和群组。输入关键词，即可浏览相关公开来源。 |
+| 神马搜索 | [@smss](https://t.me/smss?start=spread_7213322412) | 发送关键词给我即可帮你找到相关频道、群组、新闻、视频、音乐等内容。 |
+| 搜搜(SOSO) | [@soso](https://t.me/soso?start=a_7213322412) | 发送关键词来寻找群组、频道或视频。搜遍全网 群组·频道·视频 |
+| 超级索引 | [@CJSY](https://t.me/CJSY?start=7213322412) | 找群组、频道、视频、音乐、电影、资讯，发送关键词一键直达！ |
