@@ -8,6 +8,7 @@
 | :--- | :--- | :--- |
 | 快搜 | [@kuai](https://t.me/kuai?start=a_3BAMJA3) | TG必备的搜索引擎，帮你发现有趣的群组，频道、视频、音乐、电影、新闻 |
 | 神马搜索 | [@smss](https://t.me/smss?start=spread_7213322412) | 发送关键词即可帮你找到相关频道、群组、新闻、视频、音乐等内容。 |
+| 秒搜 | [@miao6bot](https://t.me/miao6bot?start=seo) | 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源。网页版：[miao6bot.cc](https://miao6bot.cc) |
 
 <details>
 <summary>关键词</summary>
